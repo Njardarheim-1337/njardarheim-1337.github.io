@@ -1,0 +1,6 @@
+# security.txt — RFC 9116
+Contact: mailto:security@goto10.xyz
+Preferred-Languages: no, en
+Expires: 2027-06-06T00:00:00.000Z
+# Policy: https://goto10.xyz/security-policy
+# Encryption: https://goto10.xyz/security-pgp-key.txt
